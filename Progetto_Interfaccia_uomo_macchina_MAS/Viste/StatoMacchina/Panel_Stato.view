@@ -1,0 +1,203 @@
+<div id="Panel_Stato"
+     data-tchmi-type="TcHmi.Controls.System.TcHmiView"
+     data-tchmi-top="0" data-tchmi-left="0"
+     data-tchmi-width-mode="Content"
+     data-tchmi-min-width="100" data-tchmi-min-width-unit="%"
+     data-tchmi-height-mode="Content"
+     data-tchmi-min-height="100" data-tchmi-min-height-unit="%">
+
+    <!-- Background -->
+    <div id="BgStato"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiRectangle"
+         data-tchmi-left="0" data-tchmi-left-unit="px"
+         data-tchmi-top="0" data-tchmi-top-unit="px"
+         data-tchmi-width="100" data-tchmi-width-unit="%"
+         data-tchmi-height="100" data-tchmi-height-unit="%">
+        <script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">
+            { "color": "rgba(245,247,250,1)" }
+        </script>
+    </div>
+
+    <!-- Header -->
+    <div id="TxtTitleStato"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock"
+         data-tchmi-left="40" data-tchmi-left-unit="px"
+         data-tchmi-top="24" data-tchmi-top-unit="px"
+         data-tchmi-width="900" data-tchmi-width-unit="px"
+         data-tchmi-height="44" data-tchmi-height-unit="px"
+         data-tchmi-text="Stato Macchina"
+         data-tchmi-text-font-size="32">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(30,38,50,1)" }
+        </script>
+    </div>
+
+    <div id="TxtSubStato"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock"
+         data-tchmi-left="42" data-tchmi-left-unit="px"
+         data-tchmi-top="66" data-tchmi-top-unit="px"
+         data-tchmi-width="900" data-tchmi-width-unit="px"
+         data-tchmi-height="26" data-tchmi-height-unit="px"
+         data-tchmi-text="Modalità operativa e semaforo produzione"
+         data-tchmi-text-font-size="16">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(90,98,110,1)" }
+        </script>
+    </div>
+
+    <!-- Main card -->
+    <div id="CardStato"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiRectangle"
+         data-tchmi-left="40" data-tchmi-left-unit="px"
+         data-tchmi-top="112" data-tchmi-top-unit="px"
+         data-tchmi-width="1080" data-tchmi-width-unit="px"
+         data-tchmi-height="260" data-tchmi-height-unit="px">
+        <script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">
+            { "color": "rgba(255,255,255,1)" }
+        </script>
+        <script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            { "color": "rgba(220,226,235,1)" }
+        </script>
+    </div>
+
+    <!-- Lamp container (gives a "ring" effect) -->
+    <div id="LampRing"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiRectangle"
+         data-tchmi-left="80" data-tchmi-left-unit="px"
+         data-tchmi-top="150" data-tchmi-top-unit="px"
+         data-tchmi-width="160" data-tchmi-width-unit="px"
+         data-tchmi-height="160" data-tchmi-height-unit="px">
+        <script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">
+            { "color": "rgba(250,252,255,1)" }
+        </script>
+        <script data-tchmi-target-attribute="data-tchmi-border-color" type="application/json">
+            { "color": "rgba(230,235,242,1)" }
+        </script>
+    </div>
+
+    <!-- Lamp (semaforo) - keep ID for JS -->
+    <div id="Lamp"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiRectangle"
+         data-tchmi-left="92" data-tchmi-left-unit="px"
+         data-tchmi-top="162" data-tchmi-top-unit="px"
+         data-tchmi-width="136" data-tchmi-width-unit="px"
+         data-tchmi-height="136" data-tchmi-height-unit="px">
+        <!-- default color -->
+        <script data-tchmi-target-attribute="data-tchmi-fill-color" type="application/json">
+            { "color": "rgba(128,128,128,1)" }
+        </script>
+    </div>
+
+    <!-- Small label under lamp -->
+    <div id="TxtLampLabel"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock"
+         data-tchmi-left="70" data-tchmi-left-unit="px"
+         data-tchmi-top="312" data-tchmi-top-unit="px"
+         data-tchmi-width="200" data-tchmi-width-unit="px"
+         data-tchmi-height="24" data-tchmi-height-unit="px"
+         data-tchmi-text="Semaforo"
+         data-tchmi-text-font-size="16">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(90,98,110,1)" }
+        </script>
+    </div>
+
+    <!-- Right-side texts (keep IDs for JS) -->
+    <div id="TxtModo"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock"
+         data-tchmi-left="300" data-tchmi-left-unit="px"
+         data-tchmi-top="160" data-tchmi-top-unit="px"
+         data-tchmi-width="780" data-tchmi-width-unit="px"
+         data-tchmi-height="46" data-tchmi-height-unit="px"
+         data-tchmi-text="ModoOperativo: -"
+         data-tchmi-text-font-size="26">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(30,38,50,1)" }
+        </script>
+    </div>
+
+    <div id="TxtModoDesc"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextblock"
+         data-tchmi-left="300" data-tchmi-left-unit="px"
+         data-tchmi-top="214" data-tchmi-top-unit="px"
+         data-tchmi-width="820" data-tchmi-width-unit="px"
+         data-tchmi-height="40" data-tchmi-height-unit="px"
+         data-tchmi-text="Stato: offline"
+         data-tchmi-text-font-size="18">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(90,98,110,1)" }
+        </script>
+    </div>
+
+    <!-- Home button (bottom right) - keep ID -->
+    <div id="TcHmiButton_2"
+         data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiButton"
+         data-tchmi-height="68" data-tchmi-height-unit="px"
+         data-tchmi-left="485" data-tchmi-left-unit="px"
+         data-tchmi-text="Home"
+         data-tchmi-top="442" data-tchmi-top-unit="px"
+         data-tchmi-width="144" data-tchmi-width-unit="px"
+         data-tchmi-word-wrap="true"
+         data-tchmi-text-font-size="18">
+        <script data-tchmi-target-attribute="data-tchmi-text-color" type="application/json">
+            { "color": "rgba(0, 0, 0, 1)" }
+        </script>
+        <script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+            [
+            {
+            "event": "TcHmiButton_2.onPressed",
+            "actions": [
+            {
+            "objectType": "JavaScript",
+            "active": true,
+            "sourceLines": [
+            "TcHmi.View.load(\\\"Desktop.view\\\", \\\"TcHmiRegion\\\")"
+            ],
+            "injectContextObject": false,
+            "asyncWait": true,
+            "waitMode": "Synchronous"
+            }
+            ]
+            }
+            ]
+        </script>
+    </div>
+
+    <!-- Existing script + triggers -->
+    <script src="Viste/StatoMacchina/Stato.js"></script>
+
+    <script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+        [
+        {
+        "event": "Panel_Stato.onAttached",
+        "actions": [
+        {
+        "objectType": "JavaScript",
+        "active": true,
+        "sourceLines": [
+        "if (window.StatoPanel_Init) window.StatoPanel_Init();"
+        ]
+        }
+        ]
+        },
+        {
+        "event": "Panel_Stato.onDetached",
+        "actions": [
+        {
+        "objectType": "JavaScript",
+        "active": true,
+        "sourceLines": [
+        "if (window.StatoPanel_Cleanup) window.StatoPanel_Cleanup();"
+        ]
+        }
+        ]
+        }
+        ]
+    </script>
+
+</div>
+
+
+
+
+

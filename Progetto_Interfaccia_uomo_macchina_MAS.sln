@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# TcXaeShell Solution File, Format Version 11.00
+VisualStudioVersion = 15.0.35116.124
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FE7A1B72-C5B7-4D7C-BB7D-76384D4DE8E1}") = "Progetto_Interfaccia_uomo_macchina_MAS", "Progetto_Interfaccia_uomo_macchina_MAS\Progetto_Interfaccia_uomo_macchina_MAS.hmiproj", "{8CC35C39-84E4-491A-9C9D-05E0F16B598D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|TwinCAT HMI = Debug|TwinCAT HMI
+		Release|TwinCAT HMI = Release|TwinCAT HMI
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8CC35C39-84E4-491A-9C9D-05E0F16B598D}.Debug|TwinCAT HMI.ActiveCfg = Debug|TwinCAT HMI
+		{8CC35C39-84E4-491A-9C9D-05E0F16B598D}.Debug|TwinCAT HMI.Build.0 = Debug|TwinCAT HMI
+		{8CC35C39-84E4-491A-9C9D-05E0F16B598D}.Release|TwinCAT HMI.ActiveCfg = Release|TwinCAT HMI
+		{8CC35C39-84E4-491A-9C9D-05E0F16B598D}.Release|TwinCAT HMI.Build.0 = Release|TwinCAT HMI
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C71B508C-50FF-44A9-A25C-2F50D9ADDF19}
+	EndGlobalSection
+EndGlobal
