@@ -1,0 +1,1 @@
+# interfaccia_uomo_macchina
